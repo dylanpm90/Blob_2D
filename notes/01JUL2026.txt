@@ -1,0 +1,37 @@
+01JUL2026
+Journal
+
+Setting up the Player Script:
+I think this is where I start losing track of how to do things. I have a hard time doing this off memory. At any rate, I've set up the inputs. Now I'm going to write the script for my character.
+
+Unlike previous 2d platformers I've made, this one incorporates acceleration and braking.
+
+So first things first, I need to make my variables for my script. This time I'm trying to make them type safe as well.
+
+I will need move_speed, acceleration, braking, gravity, jump_force and move_input variables in this project.
+
+Implementing Movement:
+Now I will use _physics_process to get the input and apply it to the velocity of the x of my character sprite.
+Also, I will add collision functionality with move_and_slide()
+
+move_input takes -1 and 1 from input left and right, that's applied to the movement. It uses the get_axis function with "move_left" and "move_right" to set left as -1 and right as 1.
+
+Next, I will add y velocity for gravity while jumping or in the air. There's an existing is_on_floor() function for detecting if the character is on the floor. Simply add gravity multiplied by delta to apply gravity to y velocity.
+
+To take the jump action, jump_force needs to be applied when the input is received and is_on_floor is true. Remember that this will be a negative value because of how game development vectors work.
+
+I've instanced the player into the level_1 scene. So far, it seems like movement is very snappy instead of accelerating to a certain speed. To make it more fluid, I'll use a lerp function. These functions have arguments for starting value, ending value and the rate at which it gets to the end value, called weight. Do this for moving and stopping.
+
+Now I'm going to flip the sprite if it is going a certian direction.
+Create an onready variable for the sprite. In the _process function, if it x velocity is greater than 0, then flip the sprite horizontally. When the sprite stops moving, prevent it from weirdly flipping by only flipping when it moves a new direction.
+
+Created new walking and jumping sprites for red goo dude and imported him into the project.
+
+Created animations with the new red doofus.
+
+Now I'm going to make the animation logic. I think later it will be made into a state machine.
+
+At this stage, I need to make an @onready variable which calls upon the Animation Player
+Then, I'll make a function. If the player is not on the floor, play the jump animation. If the player's x velocity is not zero, put them in the move animation.
+Otherwise, the player is in the idle animation.
+Call the function in the _process function.
