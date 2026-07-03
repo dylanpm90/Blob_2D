@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://5vs73hwjw078"
-path="res://.godot/imported/red_blob_single.png-a85f1b79e369ca726ee2c0e0401a400a.ctex"
+path="res://.godot/imported/red_blob_single.png-761faae0bacfc4181410d391e9797e29.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/character_sprites/red_blob/red_blob_single.png"
-dest_files=["res://.godot/imported/red_blob_single.png-a85f1b79e369ca726ee2c0e0401a400a.ctex"]
+source_file="res://assets/character_sprites/blob/red_blob_single.png"
+dest_files=["res://.godot/imported/red_blob_single.png-761faae0bacfc4181410d391e9797e29.ctex"]
 
 [params]
 

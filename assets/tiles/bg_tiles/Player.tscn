@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://djywer0f7imao"]
 
 [ext_resource type="Script" uid="uid://cpospijc67nyt" path="res://assets/tiles/bg_tiles/player.gd" id="1_hpqa3"]
-[ext_resource type="Texture2D" uid="uid://dqljac2v8al5p" path="res://assets/character_sprites/red_blob/red_blob_v1.png" id="2_hpqa3"]
+[ext_resource type="Texture2D" uid="uid://b8c5eam7ij40v" path="res://assets/character_sprites/blob/green_blob_spritesheet_v2.png" id="2_hpqa3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hpqa3"]
 size = Vector2(10, 11)
@@ -112,9 +112,6 @@ _data = {
 
 [node name="Player" type="CharacterBody2D" unique_id=1593780232]
 script = ExtResource("1_hpqa3")
-move_speed = 200.0
-acceleration = 2.0
-braking = 25.0
 jump_force = 250.0
 
 [node name="Sprite" type="Sprite2D" parent="." unique_id=687157471]
@@ -129,6 +126,7 @@ position = Vector2(0, 1.5)
 shape = SubResource("RectangleShape2D_hpqa3")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=620649301]
+offset = Vector2(10, -5)
 zoom = Vector2(5, 5)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1851879876]
